@@ -1,0 +1,7 @@
+streamlit
+agno
+google-search-results
+google-genai
+
+HOW TO RUN:
+streamlit run travelagent.py
