@@ -119,8 +119,8 @@ visa_required = st.sidebar.checkbox("🛃 Check Visa Requirements")
 travel_insurance = st.sidebar.checkbox("🛡️ Get Travel Insurance")
 currency_converter = st.sidebar.checkbox("💱 Currency Exchange Rates")
 
-SERPAPI_KEY = "f9d272cc97b99d341752326fbcbd426f6621f762930e3fe70b08accea05263ac"
-GOOGLE_API_KEY = "AIzaSyD7zOiGM8hHzGpdMOyqGT-RMVLBxPHr28c"
+SERPAPI_KEY = ""
+GOOGLE_API_KEY = ""
 os.environ["GOOGLE_API_KEY"] = GOOGLE_API_KEY
 
 params = {
